@@ -26,8 +26,10 @@ The widget's default place is the right side of the bar; move it with `omarchy b
 
 ## The bell
 
+The bell keeps the color of the bar's other icons; its glyph shows the state.
+
 - **󰂚** nothing missed.
-- **󱅫** in the accent color, with a count beside it: notifications that timed out on screen, or arrived during Do Not Disturb, since you last opened the panel. The widget widens to fit the count, which stops at **99+**; a vertical bar shows only the bell and the tooltip gives the count.
+- **󱅫** with a count beside it: notifications that timed out on screen, or arrived during Do Not Disturb, since you last opened the panel. The widget widens to fit the count, which stops at **99+**; a vertical bar shows only the bell and the tooltip gives the count.
 - **󰂛** Do Not Disturb is on.
 
 A click opens the panel, a middle click toggles Do Not Disturb, and a right click marks everything read.
@@ -65,7 +67,7 @@ An app's own actions, such as the chat a Teams card opens, end with the notifica
 
 | Setting | Default | |
 |---|---|---|
-| Bar label | `Missed` | `Missed` shows the count beside the bell, `None` only colors it |
+| Bar label | `Missed` | `Missed` shows the count beside the bell, `None` shows only the bell |
 
 ## What it stores
 

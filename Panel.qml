@@ -416,8 +416,6 @@ Panel {
     // The slot widens by the number and its gap so it never covers its neighbours.
     slotSize: Style.bar.iconSlot + (labelText !== "" ? Math.ceil(countMetrics.advanceWidth) + Style.space(4) : 0)
     tooltipText: root.tooltip()
-    active: root.missed > 0 || root.dnd
-    activeColor: Color.accent
     onPressed: function(buttonCode) {
       if (buttonCode === Qt.MiddleButton) root.toggleDnd()
       else if (buttonCode === Qt.RightButton) root.readAll()

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- The bell and its missed count keep the color of the bar's other icons instead of the accent color, when notifications were missed and during Do Not Disturb; the glyph alone shows the state.
+
 ## 1.2.0
 
 - A plugin service reads the history, the Do Not Disturb flag and the plugin's own marks once for every monitor's bar, instead of each bar watching and rereading them on its own; the bells and panels on every monitor bind to it.
